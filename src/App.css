@@ -1,0 +1,140 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  /* background-color: #95aaca; */
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  color: #333;
+  min-height: 100vh; 
+
+}
+
+
+
+.parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+ 
+
+.card {
+  height: auto;
+  width: 300px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+ box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+ 
+
+}
+.card:hover {
+  transform: scale(1.05); 
+
+}
+
+.card .top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  /* border: 2px solid rgb(5, 5, 189); */
+
+  
+   
+ 
+}
+
+.card .top img{
+
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid rgb(236, 234, 234);
+ 
+  padding: 2px;
+  object-fit: cover;
+}
+
+
+.save-button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #c7c8c9;
+  color: rgb(0, 0, 0);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.card .middle{
+  margin-top: 15px;
+ /* border:  2px solid rgb(5, 5, 189); */
+  padding: 10px 0px;
+  margin-bottom: 50px;
+   
+
+}
+.card .middle p{
+  font-size: 14px;
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.card .middle .ago{
+  font-size: 12px;
+  color: gray;
+  font-weight: 400;
+  margin-left: 5px;
+}
+.card .middle h1{
+  font-size: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+.card .middle .tags{
+  display: flex;
+  gap: 10px;
+
+}
+.card .middle .tag{
+  background-color: #e0e0e0;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  font-size: 12px;
+}
+.card .bottom{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #817f7f;
+  padding: 15px 0px;
+  /* border: 2px solid rgb(5, 5, 189); */
+ 
+}
+.card p{
+  font-size: 12px;
+  
+}
+
+.card .bottom button{
+  padding: 8px 15px;
+  border: none;
+  background-color: #000000;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}

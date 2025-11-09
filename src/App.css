@@ -7,7 +7,14 @@
 
 body {
   /* background-color: #95aaca; */
-  background: linear-gradient(120deg, #f6d365, #fda085);
+  /* background: linear-gradient(120deg, #f6d365, #fda085); */
+  /* background: linear-gradient(135deg, #fff3e0, #ffe0b2, #fff8e1); */
+    /* background: linear-gradient(135deg, #fef6e4, #fde2e4, #e3f2fd); */
+      /* background: linear-gradient(120deg, #f9fafb, #eef2f3); */
+        background: linear-gradient(135deg, #ffe5b9, #ffc3a0);
+
+
+
   color: #333;
   min-height: 100vh; 
 
@@ -20,7 +27,7 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  gap: 20px;
+  gap: 30px;
   flex-wrap: wrap;
   margin: 10px;
 }
@@ -32,14 +39,14 @@ body {
   background-color: white;
   padding: 20px;
   border-radius: 20px;
- box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-  transition: transform 0.2s;
+ box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
  
 
 }
 .card:hover {
-  transform: scale(1.05); 
-
+ transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
 }
 
 .card .top{
@@ -48,21 +55,18 @@ body {
   align-items: center;
   margin-bottom: 20px;
   /* border: 2px solid rgb(5, 5, 189); */
-
-  
-   
- 
 }
 
 .card .top img{
 
-  height: 40px;
-  width: 40px;
-  border-radius: 50%;
+  height: 50px;
+  width: 50px;
+  border-radius: 8px;
   border: 1px solid rgb(236, 234, 234);
- 
+  border: 1px solid #eceaea;
+  padding: 4px;
   padding: 2px;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 
@@ -73,12 +77,13 @@ body {
   gap: 5px;
   padding: 5px 10px;
   border: none;
-  background-color: #c7c8c9;
+  background-color: #e2e4e6;
   color: rgb(0, 0, 0);
   border-radius: 8px;
   cursor: pointer;
   font-size: 14px;
 }
+
 
 .card .middle{
   margin-top: 15px;
